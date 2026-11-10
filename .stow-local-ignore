@@ -12,6 +12,7 @@
 \.claude
 
 README.md
+^/CLAUDE\.md
 docs
 
 flake.*
