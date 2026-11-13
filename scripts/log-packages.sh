@@ -29,8 +29,8 @@ EXCLUDE=(
   'nix-zsh-completions-.*'
 )
 
-# JS tooling and global npm packages are managed through mise, not brew
-brew bundle dump --force --no-npm --no-vscode --file="$REPO/brew.txt"
+# JS/Go/Rust tooling and global npm/go/cargo packages are managed through mise, not brew
+brew bundle dump --force --no-npm --no-go --no-cargo --no-vscode --file="$REPO/brew.txt"
 
 # $SYSTEM/sw links to the merged profile of environment.systemPackages,
 # resolve it since nix-store otherwise queries the generation it sits in.
