@@ -53,6 +53,7 @@ git-commits() {
 claude() {
 	local -a plugins
 	[[ -n $ORCA_WORKSPACE_ID ]] && plugins+=(--plugin-dir "$XDG_CONFIG_HOME/orca/claude-plugin")
+	[[ -n $REX_SESSION ]] && plugins+=(--plugin-dir "$XDG_CONFIG_HOME/rex/claude-plugin")
 	command claude "${plugins[@]}" "$@"
 }
 alias opus="claude --model opus"

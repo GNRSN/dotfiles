@@ -1,0 +1,4 @@
+{
+  "name": "rex",
+  "description": "Rex skill stub written by \"rex skill setup\", moved here from ~/.claude/skills. Loaded per session via --plugin-dir only when running inside Rex (see zsh alias.zsh)."
+}
