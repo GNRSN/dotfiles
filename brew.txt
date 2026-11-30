@@ -62,6 +62,8 @@ cask "sf-symbols"
 cask "thebrowsercompany-dia"
 # Open-source code editor
 cask "visual-studio-code"
+# Menu bar toolkit with keep-awake, system monitor and volume mixer
+cask "vorssaint"
 # Multiplayer code editor
 cask "zed"
 # Gecko based web browser

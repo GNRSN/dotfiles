@@ -267,6 +267,8 @@
     "sf-symbols"
     # I still use this for merge conflicts (ashamed)
     "visual-studio-code"
+    # Menu bar toolkit: keep-awake, system monitor, volume mixer
+    "vorssaint"
     # Next gen editor
     "zed"
     # Try arc alternative
