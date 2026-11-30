@@ -38,6 +38,8 @@
     fastgron
     # Better find
     fd
+    # Audio/video converter and recorder
+    ffmpeg
     # Fuzzy finder
     fzf
     # Keep version fresh, xcode updates slowly
